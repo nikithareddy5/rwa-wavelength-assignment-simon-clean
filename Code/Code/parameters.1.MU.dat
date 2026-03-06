@@ -1,0 +1,12 @@
+Load
+60
+Filename
+bidring.dat
+NumWavelengths
+8
+Calls
+500000
+Assignment
+MOST_USED
+Routing
+SHORTEST_PATH
